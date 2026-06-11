@@ -12,7 +12,7 @@ This project was developed as part of a programming languages course and impleme
 - Recursive Functions
 - Runtime Type Checking
 - Error Handling
-
+  
 ## Features
 
 ### Supported Data Types
@@ -34,9 +34,36 @@ This project was developed as part of a programming languages course and impleme
 - Arithmetic expressions
 - String concatenation
 
-Example:
+## Dependencies
+
+This project was completed as part of a programming languages course and depends on several course-provided modules that are not included in this repository.
+
+These modules include:
+
+- `MicroCamlTypes`
+- `TokenTypes`
+- `Utils`
+
+The repository contains my implementations of the lexer, parser, and evaluator, which build upon the course-provided abstract syntax tree definitions, token definitions, and utility functions.
+
+As a result, the project is not intended to be built independently outside of the original course environment.
+
+### Example Program
 
 ```ocaml
-let x = 5 in
-x + 10
+let rec fact =
+  fun n ->
+    if n = 0 then
+      1
+    else
+      n * fact (n - 1)
+in
+fact 5
 ```
+
+Expected Result:
+
+```text
+120
+```
+
